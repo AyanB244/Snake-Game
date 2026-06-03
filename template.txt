@@ -1,0 +1,76 @@
+BASIC WEBSITE CODE
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple HTML Website</title>
+</head>
+<body>
+ 
+    <header>
+<h1>Welcome to My Simple Website</h1>
+<p>A basic example using only HTML.</p>
+</header>
+ 
+    <nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+ 
+    <main>
+<section id="home">
+<h2>Home Section</h2>
+<p>This is the main content area of the homepage. There is no CSS applied, so it appears in the browser's default style.</p>
+<h3>Here are some basic HTML elements:</h3>
+<ul>
+<li><strong>Unordered list:</strong> using `&lt;ul&gt;` and `&lt;li&gt;`</li>
+<li><em>Emphasis:</em> using `&lt;em&gt;` or `&lt;i&gt;`</li>
+<li><a href="https://example.com">A link to example.com</a></li>
+</ul>
+ 
+            <p>We can also add a simple table:</p>
+<table>
+<thead>
+<tr>
+<th>Header 1</th>
+<th>Header 2</th>
+<th>Header 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data A</td>
+<td>Data B</td>
+<td>Data C</td>
+</tr>
+<tr>
+<td>Data X</td>
+<td>Data Y</td>
+<td>Data Z</td>
+</tr>
+</tbody>
+</table>
+</section>
+ 
+        <section id="about">
+<h2>About Us</h2>
+<p>This section would contain information about the organization or person running the site.</p>
+</section>
+<section id="contact">
+<h2>Contact Information</h2>
+<p>You can reach us via email at <a href="mailto:contact@example.com">contact@example.com</a>.</p>
+</section>
+</main>
+ 
+    <footer>
+<p>&copy; 2025 Simple HTML Website. All rights reserved.</p>
+</footer>
+ 
+</body>
+</html>

@@ -1,0 +1,112 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'VT323' , monospace;
+}
+body, .snake {
+    background-color: gray;
+}
+
+#game-board {
+    border-radius: 100px;
+    display: grid;
+    grid-template-columns: repeat(20, 20px);
+    grid-template-rows: repeat(20, 20px);
+    margin: 5px;
+}
+
+.game-border-1 {
+  border: #595f43 solid 10px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 10px #d1e48d;
+}
+ 
+.game-border-2 {
+  border: #abb78a solid 8px;
+  border-radius: 26px;
+  box-shadow: inset 0 0 0 10px #abb78a;
+}
+ 
+.game-border-3 {
+  border: #8b966c solid 30px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 5px #8b966c;
+}
+
+#instruction-text{
+    position:absolute;
+    top: 60%;
+    color: #333;
+    width: 300px;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 60px;
+    margin: 0;
+}
+
+.scores{
+    display: flex;
+    justify-content: space-between;
+}
+
+#score{
+    color: #333;
+}
+
+#score,
+#highScore {
+    font-size: 40px;
+    font-weight: bolder;
+    margin: 10px 0;
+}
+
+#highScore {
+    color: red;
+    display: none;
+}
+
+.game-border-3,
+#logo {
+    background-color: rgb(199, 199, 129);
+}
+
+.snake {
+    border: blue 1px dotted;
+    background-color: black ;
+
+}
+
+.snake.head {
+    background-color: white;
+}
+
+.special-food {
+    transform: scale(1.4);
+    background-color: orange !important;
+    border: 3px solid gold;
+    box-shadow: 0 0 8px rgba(255,165,0,0.8);
+    animation: special-blink 0.8s infinite;
+}
+
+
+@keyframes special-blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.25; }
+    100% { opacity: 1; }
+}
+
+#special-timer-wrapper {
+    pointer-events: none;
+}
+
+.food{
+    background-color: aqua;
+    border: #999 5px solid;
+}
+
+#logo{
+    position: absolute;
+}
